@@ -144132,7 +144132,7 @@ if(s==null)s=""
 if(s.length!==0){q=$.WC()
 r=B.n.V(s)
 q=q.b.test(r)}else q=!1
-if(q)return A.bBj(s,"1.1.0")>0
+if(q)return A.bBj(s,"1.2.0")>0
 return!1},
 b_U(a){var s,r=this.GU(a)
 if(r===0){s=this.db.h(0,B.n.V(a))
@@ -146560,7 +146560,7 @@ j=A.dq(B.kZ,1)
 i=A.b1(p,B.agy,B.K,p,p,new A.b3(B.i3.cr(0.14),p,p,A.an(10),p,p,B.Z),p,p,p,B.dR,p,p,p)
 h=A.I("\u064a\u062a\u0648\u0641\u0631 \u062a\u062d\u062f\u064a\u062b \u062c\u062f\u064a\u062f \u0644\u0644\u062a\u0637\u0628\u064a\u0642 ("+r+")",p,p,p,p,A.cc(p,p,B.fN,p,p,p,p,p,p,p,p,13,p,p,B.a0,p,p,!0,p,p,p,p,p,p,p,p),p,p,p)
 m=m.cx
-m=m.length!==0?m:"\u0625\u0635\u062f\u0627\u0631\u0643 \u0627\u0644\u062d\u0627\u0644\u064a v1.1.0 \u2014 \u0627\u0636\u063a\u0637 \u0644\u0639\u0631\u0636 \u062a\u0641\u0627\u0635\u064a\u0644 \u0627\u0644\u062a\u062d\u062f\u064a\u062b."
+m=m.length!==0?m:"\u0625\u0635\u062f\u0627\u0631\u0643 \u0627\u0644\u062d\u0627\u0644\u064a v1.2.0 \u2014 \u0627\u0636\u063a\u0637 \u0644\u0639\u0631\u0636 \u062a\u0641\u0627\u0635\u064a\u0644 \u0627\u0644\u062a\u062d\u062f\u064a\u062b."
 B.i.L(o,A.b([B.bA,A.eW(!1,n,!0,A.b1(p,A.ar(A.b([i,B.f1,A.aN(A.bd(A.b([h,B.h7,A.I(m,2,B.aU,p,p,A.cc(p,p,B.uw,p,p,p,p,p,p,p,p,11.5,p,p,p,p,p,!0,p,p,p,p,p,p,p,p),p,p,p)],l),B.aY,B.w,B.C,B.Q),1),A.cL(B.D9,B.Bb,p,p)],l),B.D,B.w,B.C,0,p),B.K,p,p,new A.b3(B.e1,p,j,k,p,p,B.Z),p,p,p,B.Ca,p,p,p),p,!0,p,p,p,p,p,p,p,p,p,p,q.r,p,p,p,p,p,p,p)],l))}o.push(B.dp)
 o.push(q.atV(a))
 o.push(B.fC)
@@ -149976,7 +149976,7 @@ else s=e!=null?"\u064a\u062a\u0648\u0641\u0631 \u062a\u062d\u062f\u064a\u062b (\
 if(!g)r=c&&f.length!==0||e!=null||h.cx.length!==0
 else r=!0
 q=g?B.w_:B.ag8
-p=A.aN(A.I("\u0627\u0644\u0625\u0635\u062f\u0627\u0631 \u0627\u0644\u062d\u0627\u0644\u064a: v1.1.0 (\u0628\u0646\u0627\u0621 2)",i,i,i,i,B.bIk,i,i,i),1)
+p=A.aN(A.I("\u0627\u0644\u0625\u0635\u062f\u0627\u0631 \u0627\u0644\u062d\u0627\u0644\u064a: v1.2.0 (\u0628\u0646\u0627\u0621 2)",i,i,i,i,B.bIk,i,i,i),1)
 o=g?B.e1:B.i9
 n=A.an(6)
 m=A.dq(g?B.kZ:B.jp,1)
@@ -150233,7 +150233,7 @@ $1(a){var s=this
 return new A.o7(new A.b9m(s.a,s.b,s.c,s.d,s.e,s.f,a),null)},
 $S:337}
 A.b9m.prototype={
-$2(a,b){var s,r=this,q=null,p=A.an(18),o=r.c,n=r.d,m=t.p,l=r.e,k=r.f,j=A.b([A.I("\u0625\u0635\u062f\u0627\u0631\u0643 \u0627\u0644\u0645\u062b\u0628\u062a \u062d\u0627\u0644\u064a\u0627\u064b: v1.1.0 (\u0631\u0642\u0645 \u0627\u0644\u0628\u0646\u0627\u0621: 2).\n\u0633\u064a\u064f\u062d\u0641\u0638 \u0627\u0644\u0625\u0639\u0644\u0627\u0646 \u0643\u0646\u0635 \u0635\u0631\u064a\u062d \u0641\u064a Google Sheets \u0644\u062a\u062c\u0646\u0628 \u062a\u062d\u0648\u0644\u0647 \u0625\u0644\u0649 \u062a\u0627\u0631\u064a\u062e.",q,q,q,q,B.bIC,q,q,q),B.bA,A.ar(A.b([A.aN(A.dj(q,B.aO,!1,q,!0,B.P,q,A.dn(),o,q,q,q,q,q,2,B.aiu,B.a_,!0,q,!0,q,!1,q,B.aM,q,q,q,q,B.yW,q,q,q,1,q,q,!1,"\u2022",q,q,q,q,q,!1,q,q,!1,q,!0,q,B.aN,q,q,q,q,q,q,q,q,q,q,q,q,!0,B.ay,q,B.b_,q,q,q,q),1),B.f0,A.aN(A.dj(q,B.aO,!1,q,!0,B.P,q,A.dn(),n,q,q,q,q,q,2,B.aiG,B.a_,!0,q,!0,q,!1,q,B.aM,q,q,q,q,B.hH,q,q,q,1,q,q,!1,"\u2022",q,q,q,q,q,!1,q,q,!1,q,!0,q,B.aN,q,q,q,q,q,q,q,q,q,q,q,q,!0,B.ay,q,B.b_,q,q,q,q),1)],m),B.D,B.w,B.C,0,q),B.d7,A.dj(q,B.aO,!1,q,!0,B.P,q,A.dn(),l,q,q,q,q,q,2,B.aiy,B.a_,!0,q,!0,q,!1,q,B.aM,q,q,q,q,q,q,q,q,4,2,q,!1,"\u2022",q,q,q,q,q,!1,q,q,!1,q,!0,q,B.aN,q,q,q,q,q,q,q,q,q,q,q,q,!0,B.ay,q,B.b_,q,q,q,q),B.d7,A.dj(q,B.aO,!1,q,!0,B.P,q,A.dn(),k,q,q,q,q,q,2,B.aiE,B.a_,!0,q,!0,q,!1,q,B.aM,q,q,q,q,B.yX,q,q,q,1,q,q,!1,"\u2022",q,q,q,q,q,!1,q,q,!1,q,!0,q,B.aN,q,q,q,q,q,q,q,q,q,q,q,q,!0,B.ay,q,B.b_,q,q,q,q)],m),i=r.a,h=i.b
+$2(a,b){var s,r=this,q=null,p=A.an(18),o=r.c,n=r.d,m=t.p,l=r.e,k=r.f,j=A.b([A.I("\u0625\u0635\u062f\u0627\u0631\u0643 \u0627\u0644\u0645\u062b\u0628\u062a \u062d\u0627\u0644\u064a\u0627\u064b: v1.2.0 (\u0631\u0642\u0645 \u0627\u0644\u0628\u0646\u0627\u0621: 2).\n\u0633\u064a\u064f\u062d\u0641\u0638 \u0627\u0644\u0625\u0639\u0644\u0627\u0646 \u0643\u0646\u0635 \u0635\u0631\u064a\u062d \u0641\u064a Google Sheets \u0644\u062a\u062c\u0646\u0628 \u062a\u062d\u0648\u0644\u0647 \u0625\u0644\u0649 \u062a\u0627\u0631\u064a\u062e.",q,q,q,q,B.bIC,q,q,q),B.bA,A.ar(A.b([A.aN(A.dj(q,B.aO,!1,q,!0,B.P,q,A.dn(),o,q,q,q,q,q,2,B.aiu,B.a_,!0,q,!0,q,!1,q,B.aM,q,q,q,q,B.yW,q,q,q,1,q,q,!1,"\u2022",q,q,q,q,q,!1,q,q,!1,q,!0,q,B.aN,q,q,q,q,q,q,q,q,q,q,q,q,!0,B.ay,q,B.b_,q,q,q,q),1),B.f0,A.aN(A.dj(q,B.aO,!1,q,!0,B.P,q,A.dn(),n,q,q,q,q,q,2,B.aiG,B.a_,!0,q,!0,q,!1,q,B.aM,q,q,q,q,B.hH,q,q,q,1,q,q,!1,"\u2022",q,q,q,q,q,!1,q,q,!1,q,!0,q,B.aN,q,q,q,q,q,q,q,q,q,q,q,q,!0,B.ay,q,B.b_,q,q,q,q),1)],m),B.D,B.w,B.C,0,q),B.d7,A.dj(q,B.aO,!1,q,!0,B.P,q,A.dn(),l,q,q,q,q,q,2,B.aiy,B.a_,!0,q,!0,q,!1,q,B.aM,q,q,q,q,q,q,q,q,4,2,q,!1,"\u2022",q,q,q,q,q,!1,q,q,!1,q,!0,q,B.aN,q,q,q,q,q,q,q,q,q,q,q,q,!0,B.ay,q,B.b_,q,q,q,q),B.d7,A.dj(q,B.aO,!1,q,!0,B.P,q,A.dn(),k,q,q,q,q,q,2,B.aiE,B.a_,!0,q,!0,q,!1,q,B.aM,q,q,q,q,B.yX,q,q,q,1,q,q,!1,"\u2022",q,q,q,q,q,!1,q,q,!1,q,!0,q,B.aN,q,q,q,q,q,q,q,q,q,q,q,q,!0,B.ay,q,B.b_,q,q,q,q)],m),i=r.a,h=i.b
 if(h!=null)B.i.L(j,A.b([B.bt,A.I(h,q,q,q,q,B.bKa,q,q,q)],m))
 j=A.dw(A.hJ(A.bd(j,B.cf,B.w,B.aK,B.Q),q,B.a_,q,q,B.b4),q,460)
 h=i.a
@@ -167695,7 +167695,7 @@ B.bLD=new A.a6("\u0641\u062d\u0635 \u0627\u0644\u0631\u0627\u0628\u0637",null,B.
 B.bLF=new A.a6("\u062e\u0631\u0648\u062c",null,null,null,null,null,null,null,null,null,null)
 B.bLG=new A.a6("\u0641\u062a\u062d \u0627\u0644\u0633\u062c\u0644",null,null,null,null,null,null,null,null,null,null)
 B.bLH=new A.a6("\u064a\u0645\u0643\u0646\u0643 \u0646\u0633\u062e \u0645\u062d\u062a\u0648\u0649 \u0627\u0644\u0646\u0633\u062e\u0629 \u0644\u0644\u062d\u0627\u0641\u0638\u0629 \u0625\u0630\u0627 \u0631\u063a\u0628\u062a \u0628\u0646\u0642\u0644\u0647\u0627:",null,null,null,null,null,null,null,null,null,null)
-B.bLI=new A.a6("\u0627\u0644\u0625\u0635\u062f\u0627\u0631 1.1.0",null,B.a01,null,null,null,null,null,null,null,null)
+B.bLI=new A.a6("\u0627\u0644\u0625\u0635\u062f\u0627\u0631 1.2.0",null,B.a01,null,null,null,null,null,null,null,null)
 B.zc=new A.a6("\u062d\u0641\u0638 \u0641\u064a Google Sheets",null,null,null,null,null,null,null,null,null,null)
 B.bLJ=new A.a6("\u0627\u0644\u0643\u0644 (\u062c\u0645\u064a\u0639 \u0627\u0644\u0625\u062c\u0627\u0632\u0627\u062a)",null,B.c7,null,null,null,null,null,null,null,null)
 B.bLK=new A.a6("\u0627\u0633\u062a\u0639\u0627\u062f\u0629 \u0648\u062a\u0637\u0628\u064a\u0642",null,null,null,null,null,null,null,null,null,null)
